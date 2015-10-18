@@ -1,3 +1,5 @@
+# **Snowball gene assembler**
+
 ALGORITHM DESCRIPTION
 
 http://arxiv.org/abs/1510.03923
