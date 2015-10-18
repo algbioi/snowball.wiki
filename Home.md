@@ -1,1 +1,44 @@
-This page will be updated by 19.10.2015.
+ALGORITHM DESCRIPTION
+
+http://arxiv.org/abs/1510.03923
+
+LICENSE
+
+GNU General Public License (http://www.gnu.org/licenses/).
+
+SYSTEM REQUIREMENTS
+* Linux or OS X (tested on: OS X 10.10.5, Ubuntu 14.10, Debian 7.8)
+* Python 2.7, biopython
+* HMMER 3 (http://hmmer.janelia.org, tested with HMMER 3.0)
+
+MINIMUM HARDWARE REQUIREMENTS
+* 1 CPU (but use as many as you can)
+* 4GB RAM (typically 1-4GB per CPU)
+
+DATABASE
+* Profile HMMs can be downloaded from: http://pfam.xfam.org
+* Tested with Pfam v27, the decompressed `Pfam-A.hmm file`
+
+INSTALLATION
+* Install Python, biopython, HMMER (if not already available)
+* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball (go to the `release` folder)
+* Decompress the downloaded file (e.g. `tar -zxvf snowball_1_0.tar.gz`)
+* Let `$INSTALL_DIR` be the directory that contains the `algbioi` directory that you just decompressed. 
+* Set the `PYTHONPATH` variable:
+ 
+`export PYTHONPATH=$INSTALL_DIR:$PYTHONPATH`
+
+RUNNING _Snowball_
+
+* Run _Snowball_ with `-h` to learn all available parameters: 
+
+`python $INSTALL_DIR/algbioi/ga/run.py -h`
+
+* For instance, you could run _Snowball_ with parameters: 
+
+`python $INSTALL_DIR/algbioi/ga/run.py -f pair1.fq.gz -s pair2.fq.gz -m Pfam-A_and_Amphora2.hmm -i 225`
+
+Note
+
+* Although this software has been thoroughly tested, please report any issue, by creating an _Issue_ on the download site. 
+* The tool is being further evaluated.
