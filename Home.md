@@ -23,7 +23,7 @@ DATABASE
 
 INSTALLATION
 * Install Python, biopython, HMMER (if not already available)
-* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball (go to the `release` folder, click on `snowball_1_0.tar.gz`, click no `Raw`)
+* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball/releases (click on `snowball_1_0.tar.gz`)
 * Decompress the downloaded file (e.g. `tar -zxvf snowball_1_0.tar.gz`)
 * Let `$INSTALL_DIR` be the directory that contains the `algbioi` directory that you just decompressed. 
 * Set the `PYTHONPATH` variable:
