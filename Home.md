@@ -7,6 +7,7 @@ http://arxiv.org/abs/1510.03923
 LICENSE
 
 GNU General Public License (http://www.gnu.org/licenses/).
+
 (some python modules may have less restrictive license)
 
 SYSTEM REQUIREMENTS
