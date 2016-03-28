@@ -7,6 +7,7 @@ http://arxiv.org/abs/1510.03923
 LICENSE
 
 GNU General Public License (http://www.gnu.org/licenses/).
+(some python modules may have less restrictive license)
 
 SYSTEM REQUIREMENTS
 * Linux or OS X (tested on: OS X 10.10.5, Ubuntu 14.10, Debian 7.8)
@@ -23,8 +24,8 @@ DATABASE
 
 INSTALLATION
 * Install Python, biopython, HMMER (if not already available)
-* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball/releases (click on `snowball_1_0.tar.gz`)
-* Decompress the downloaded file (e.g. `tar -zxvf snowball_1_0.tar.gz`)
+* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball/releases (click on `snowball_1_1.tar.gz`)
+* Decompress the downloaded file (e.g. `tar -zxvf snowball_1_1.tar.gz`)
 * Let `$INSTALL_DIR` be the directory that contains the `algbioi` directory that you just decompressed. 
 * Set the `PYTHONPATH` variable:
  
