@@ -30,6 +30,10 @@ INSTALLATION
  
 `export PYTHONPATH=$INSTALL_DIR:$PYTHONPATH`
 
+BENCHMARK DATASETS
+
+https://figshare.com/articles/Snowball_benchmark_datasets/3124909 (10.6084/m9.figshare.3124909)
+
 RUNNING _Snowball_
 
 * Run _Snowball_ with `-h` to learn all available parameters: 
