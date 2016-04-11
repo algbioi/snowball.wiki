@@ -2,7 +2,7 @@
 
 ALGORITHM DESCRIPTION
 
-http://arxiv.org/abs/1510.03923
+http://arxiv.org/abs/1510.03923 (preprint)
 
 LICENSE
 
@@ -20,8 +20,11 @@ MINIMUM HARDWARE REQUIREMENTS
 * 4GB RAM (typically 1-4GB per CPU)
 
 DATABASE
-* Profile HMMs can be downloaded from: http://pfam.xfam.org
+* Pfam profile HMMs can be downloaded from: http://pfam.xfam.org
 * Tested with Pfam v27, the decompressed `Pfam-A.hmm file`
+* Amphora 2 profile HMMs can be downloaded from: https://github.com/martinwu/AMPHORA2/tree/master/Marker
+* The program was tested with the following Amphora 2 profile HMMs: dnaG, infC, pgk, rpoB, tsf, frr, nusA, pyrG, rpmA, smpB, rpsC, rpsI, rpsK, rpsS, rpsB, rpsE, rpsJ, rpsM, rplA, rplB, rplC, rplD, rplE, rplF, rplK, rplL, rplM, rplN, rplP, rplS and rplT.
+* To use several profile HMMs, please concatenate all respective HMM files and run Snowball with a single HMM file. 
 
 INSTALLATION
 * Install Python, biopython, HMMER (if not already available)
@@ -44,7 +47,7 @@ RUNNING _Snowball_
 
 * For instance, you could run _Snowball_ with parameters: 
 
-`python $INSTALL_DIR/algbioi/ga/run.py -f pair1.fq.gz -s pair2.fq.gz -m Pfam-A_and_Amphora2.hmm -i 225`
+`python $INSTALL_DIR/algbioi/ga/run.py -f pair1.fq.gz -s pair2.fq.gz -m Pfam-A.hmm -i 225`
 
 Note
 
