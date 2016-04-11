@@ -6,7 +6,7 @@ http://arxiv.org/abs/1510.03923 (preprint)
 
 LICENSE
 
-GNU General Public License (http://www.gnu.org/licenses/).
+GNU General Public License version 3 (http://www.gnu.org/licenses/).
 
 (some python modules may have less restrictive license)
 
