@@ -8,11 +8,11 @@ LICENSE
 
 GNU General Public License version 3 (http://www.gnu.org/licenses/).
 
-(some python modules may have less restrictive license)
+(Note that python modules in the `algbioi.com` package have a less restrictive license.)
 
 SYSTEM REQUIREMENTS
 * Linux or OS X (tested on: OS X 10.10.5, Ubuntu 14.10, Debian 7.8)
-* Python 2.7, biopython
+* Python 2.7, biopython (tested with biopython 1.64)
 * HMMER 3 (http://hmmer.janelia.org, tested with HMMER 3.0)
 
 MINIMUM HARDWARE REQUIREMENTS
@@ -21,15 +21,17 @@ MINIMUM HARDWARE REQUIREMENTS
 
 DATABASE
 * Pfam profile HMMs can be downloaded from: http://pfam.xfam.org
-* Tested with Pfam v27, the decompressed `Pfam-A.hmm file`
+* Tested with Pfam v27, the decompressed `Pfam-A.hmm` file
 * Amphora 2 profile HMMs can be downloaded from: https://github.com/martinwu/AMPHORA2/tree/master/Marker
 * The program was tested with the following Amphora 2 profile HMMs: dnaG, infC, pgk, rpoB, tsf, frr, nusA, pyrG, rpmA, smpB, rpsC, rpsI, rpsK, rpsS, rpsB, rpsE, rpsJ, rpsM, rplA, rplB, rplC, rplD, rplE, rplF, rplK, rplL, rplM, rplN, rplP, rplS and rplT.
-* To use several profile HMMs, please concatenate all respective HMM files and run Snowball with a single HMM file. 
+* To use several profile HMMs, please concatenate all respective HMM files and run Snowball with a single HMM file.
+* To get the latest Pfam profile HMMs version 29.0, issue the following command from the command line: 
+`wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam29.0/Pfam-A.hmm.gz`
 
 INSTALLATION
 * Install Python, biopython, HMMER (if not already available)
-* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball/releases (click on `snowball_1_1.tar.gz`)
-* Decompress the downloaded file (e.g. `tar -zxvf snowball_1_1.tar.gz`)
+* Download the latest version of _Snowball_ from: https://github.com/algbioi/snowball/releases (click on `snowball_1_2.tar.gz`)
+* Decompress the downloaded file (e.g. `tar -zxvf snowball_1_2.tar.gz`)
 * Let `$INSTALL_DIR` be the directory that contains the `algbioi` directory that you just decompressed. 
 * Set the `PYTHONPATH` variable:
  
@@ -52,4 +54,7 @@ RUNNING _Snowball_
 Note
 
 * Although this software has been thoroughly tested, please report any issue, by creating an _Issue_ on the download site. 
-* The tool is being further evaluated.
+
+Known Issues
+
+* Version 1.1: It is necessary to provide absolute paths or paths relative to the home directory (e.g. ~/Documents/fq_1.gz) version 1.2 does not have this limitation.
