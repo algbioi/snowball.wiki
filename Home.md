@@ -13,7 +13,7 @@ GNU General Public License version 3 (http://www.gnu.org/licenses/).
 SYSTEM REQUIREMENTS
 * Linux or OS X (tested on: OS X 10.10.5, Ubuntu 14.10, Debian 7.8)
 * Python 2.7, biopython (tested with biopython 1.64)
-* HMMER 3 (http://hmmer.janelia.org, tested with HMMER 3.0)
+* HMMER 3 (http://hmmer.janelia.org, tested with HMMER 3.0; for latest Pfam 30, you will need HMMER v3.1b2)
 
 MINIMUM HARDWARE REQUIREMENTS
 * 1 CPU (but use as many as you can)
@@ -25,8 +25,9 @@ DATABASE
 * Amphora 2 profile HMMs can be downloaded from: https://github.com/martinwu/AMPHORA2/tree/master/Marker
 * The program was tested with the following Amphora 2 profile HMMs: dnaG, infC, pgk, rpoB, tsf, frr, nusA, pyrG, rpmA, smpB, rpsC, rpsI, rpsK, rpsS, rpsB, rpsE, rpsJ, rpsM, rplA, rplB, rplC, rplD, rplE, rplF, rplK, rplL, rplM, rplN, rplP, rplS and rplT.
 * To use several profile HMMs, please concatenate all respective HMM files and run Snowball with a single HMM file.
-* To get the latest Pfam profile HMMs version 29.0, issue the following command from the command line: 
-`wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam29.0/Pfam-A.hmm.gz`
+* To get the latest Pfam profile HMMs version 30.0, issue the following command from the command line: 
+`wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam30.0/Pfam-A.hmm.gz`
+Note that you will also need to install HMMER v3.1b2 (http://hmmer.org)
 
 INSTALLATION
 * Install Python, biopython, HMMER (if not already available)
