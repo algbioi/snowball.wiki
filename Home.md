@@ -2,7 +2,7 @@
 
 ALGORITHM DESCRIPTION
 
-http://arxiv.org/abs/1510.03923 (preprint)
+http://bioinformatics.oxfordjournals.org/content/32/17/i649.full.pdf
 
 LICENSE
 
