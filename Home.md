@@ -57,5 +57,5 @@ Note
 * Although this software has been thoroughly tested, please report any issue, by creating an _Issue_ on the download site. 
 
 Known Issues
-
-* Version 1.1: It is necessary to provide absolute paths or paths relative to the home directory (e.g. ~/Documents/fq_1.gz) version 1.2 does not have this limitation.
+* Version <= 1.2: The input reads has to be in an older Illumina format, where the name of the read-ends of a paired-end read differ only in the last character (i.e. “1” and “2”), e.g. a paired-end read named “read_name” has two read-ends: “read_name\1” and “read_name\2”. In the case, your reads follow a different convention, please rename the reads.
+* Version <= 1.1: It is necessary to provide absolute paths or paths relative to the home directory (e.g. ~/Documents/fq_1.gz) version 1.2 does not have this limitation.
